@@ -29,8 +29,6 @@ This document is specifically focused on the **front-end web part** of Espeen, w
 
 - [Frontend Mobile Documentation (React Native)](https://github.com/EPITECH-ESPEEN/ESPEEN-Frontend-mobile/wiki)
 - [Backend Documentation (Node.js/Express)](https://github.com/EPITECH-ESPEEN/ESPEEN-Backend/wiki)
-- [Database Documentation (MongoDB)](https://github.com/yourrepo/wiki/database-doc)
-- [API Documentation](https://github.com/yourrepo/wiki/api-doc)
 
 </details>
 
