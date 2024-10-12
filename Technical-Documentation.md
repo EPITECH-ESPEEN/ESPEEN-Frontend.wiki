@@ -456,14 +456,6 @@ We track features and fixes using GitHub issues.
 Before starting on a task, check the issue board to see if the task is already defined.
 Always reference relevant issues in your pull requests and commit messages to provide context for your changes.
 
-
-
-
-
-
-
-
-
 ## 8. **Authentication using Redux**
 
 To handle authentication and user management we use redux.
@@ -483,6 +475,3 @@ To handle authentication and user management we use redux.
 - We use `persist-redux` to keep the user connected.
 - To completely logout the user, you need to `persist.purge()` to remove the connected user from the persistence.
 ![image](https://github.com/user-attachments/assets/3cf71439-4e95-4fff-885e-6b9ccd6f7f44)
-
-
-
